@@ -1,0 +1,15 @@
+{
+  "name": "postman-api-tests",
+  "version": "1.0.0",
+  "description": "Postman collection with API tests for a hotel booking API, run with Newman in GitHub Actions.",
+  "author": "Ahmed Muminović",
+  "license": "ISC",
+  "private": true,
+  "scripts": {
+    "test": "newman run restful-booker.postman_collection.json -r cli,htmlextra --reporter-htmlextra-export newman/report.html --reporter-htmlextra-title \"Restful Booker API tests\""
+  },
+  "devDependencies": {
+    "newman": "^6.2.1",
+    "newman-reporter-htmlextra": "^1.23.1"
+  }
+}
